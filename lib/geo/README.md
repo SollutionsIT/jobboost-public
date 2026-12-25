@@ -1,0 +1,1 @@
+Polish populated place names from GeoNames PL.zip, retrieved 2026-10-03. Source: https://download.geonames.org/export/dump/PL.zip . Feature class P, country PL, primary and ASCII names. © GeoNames contributors, CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Explicit country metadata takes precedence over potentially ambiguous place names.

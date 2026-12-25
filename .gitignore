@@ -1,0 +1,31 @@
+# Allow only the distributed source tree. Runtime data and local documents are private.
+*
+!/.gitignore
+!/README.md
+!/server.js
+!/package.json
+!/package-lock.json
+!/*.command
+!/lib/
+!/lib/*.js
+!/lib/career-prompt.txt
+!/lib/geo/
+!/lib/geo/README.md
+!/lib/geo/poland-places.json
+!/scripts/
+!/scripts/*.js
+!/scripts/*.mjs
+!/tests/
+!/tests/*.test.js
+!/public/
+!/public/*.js
+!/public/*.css
+!/public/*.html
+!/public/vendor/
+!/public/vendor/*.js
+!/public/vendor/*LICENSE*
+!/Job Boost Chrome/
+!/Job Boost Chrome/*.js
+!/Job Boost Chrome/manifest.json
+!/Job Boost Chrome/popup.html
+!/Job Boost Chrome/README.md

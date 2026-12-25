@@ -1,0 +1,33 @@
+{
+  "name": "job-boost-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check server.js && node --check public/app.js",
+    "stop": "node scripts/stop.js",
+    "stop:force": "node scripts/stop.js --force",
+    "status": "node scripts/stop.js --status",
+    "prestart": "node scripts/package-extension.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "dompurify": "3.4.16",
+    "express": "^5.1.0",
+    "mammoth": "^1.10.0",
+    "marked": "18.1.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^10.0.10",
+    "pdf-parse": "^2.4.5",
+    "playwright": "^1.55.0"
+  },
+  "devDependencies": {
+    "jsdom": "29.1.1"
+  }
+}
